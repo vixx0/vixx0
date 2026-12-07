@@ -17,6 +17,7 @@ im sensitive, do NOT be rude in any way
 pls dni if you say genshit/gayshit/goonshit(DOESN'T apply when you didnt mean to hate on genshin and you were just joking and/or you're already a fan of it)"lmaoo snowflake gi sucks" snowflake? snow? ice? Anastasya Feodorovna Snezhnaya? omg my f/o mentioned!!
 
 ☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆             
+<img width="1274" height="500" alt="Başlıksız28_20261207180055" src="https://github.com/user-attachments/assets/39e45622-50e8-486e-b144-aac7d77762fe" />
   
   DNI: racists, problematic people, people who call people corny for being themselves, MAPs, transphobic/homophobic people and people who make fun of other people's    interests 
 
