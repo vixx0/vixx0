@@ -14,7 +14,7 @@ deltarune, undertale, ddlc and lapfox
 byi!!!!!☆                                  
 sometimes i get angry easily, im VERY sorry if i make you upset!!                       
 im sensitive, do NOT be rude in any way     
-pls dni if you say genshit/gayshit/goonshit(DOESN'T apply when you didnt mean to hate on genshin and you were just joking and/or you're already a fan of it)
+pls dni if you say genshit/gayshit/goonshit(DOESN'T apply when you didnt mean to hate on genshin and you were just joking and/or you're already a fan of it)"lmaoo snowflake gi sucks" snowflake? snow? ice? Anastasya Feodorovna Snezhnaya? omg my f/o mentioned!!
 
 ☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆             
   
