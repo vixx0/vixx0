@@ -9,7 +9,7 @@ peepee poopoo
 genshin,(PLEASE dni if you bully people for liking genshin, ive been bullied ALOT and its just a game with anime people like wtf ok sorry i crashed out a little)
 deltarune, undertale, ddlc and lapfox
 
-<img src="https://github.com/vixx0/vixx0/issues/3" alt="e" width="500" height="500" />
+<img width="1370" height="1184" alt="Başlıksız27_20261207173407" src="https://github.com/user-attachments/assets/5401fac1-a1c7-4337-93ec-98fff38c7088" />
                                        
 byi!!!!!☆                                  
 sometimes i get angry easily, im VERY sorry if i make you upset!!                       
